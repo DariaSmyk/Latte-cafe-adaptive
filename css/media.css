@@ -1,0 +1,185 @@
+@media(max-width:1024px){
+    .logo{
+        width: 100%;
+        display: block;
+    }
+
+    .box{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-and-buttons{
+        align-items: center;
+    }
+
+    .menu-img{
+        display: block;
+        width: 80%;
+        padding: 120px 0px 119.75px 0px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .menu{
+        align-items: center;
+        width: 100%;
+    }
+
+    .menu-text{
+        text-align: center;
+    }
+ 
+    .buttons-container{
+        width: 100%;
+    }
+
+    button{
+        width: 100%;
+        display: block;
+    }
+
+    .buttons>li{
+        width: 100%;
+    }
+
+    .photo-left-top,.photo-left-bottom,.photo-right{
+        display: block;
+        width: 100%;
+    }
+
+    .photo-list{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .photo-list>li{
+        height: 50%;
+    }
+
+    .photo-list>li>img{
+        height: 100%;
+    }
+
+}
+
+@media(max-width:768px){
+    .header-cafe{
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .header-menu{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-us-container{
+        margin: 120px 0px 120px 0px;
+    }
+
+    .about-us-text{
+        width: 80%;
+        padding: 0;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .menu{
+        align-items: center;
+        text-align: center;
+    }
+
+    .place-list-bottom{
+        flex-direction: column;
+    }
+
+    .photo-box{
+        display: flex;
+        flex-direction: column;
+        max-width: 80%;
+        margin: 0 auto;
+    }
+    
+}
+
+@media(max-width:426px){
+    .about-us-text{
+        font-size: 26px;
+    }
+
+    .menu-title{
+        font-size: 14px;
+    }
+
+    .menu-text{
+        font-size: 20px;
+    }
+    
+    button{
+        font-size: 12px;
+    }
+
+   .winning{
+    flex-direction: column;
+    align-items: center;
+   }
+
+   .winning-title{
+    padding-top: 40px;
+    padding-bottom: 0;
+   }
+
+   .winning-text{
+    padding-top: 40px;
+    padding-bottom: 40px;
+   }
+
+   .footer-list-top{
+    font-size: 10px;
+    gap: 22px;
+   }
+
+   .footer-list-middle{
+     font-size: 10px;
+     gap: 22px;
+   }
+
+   .footer-list-bottom{
+    font-size: 12px;
+    gap: 14px;
+   }
+
+   }
+
+@media(max-width:320px){
+    .about-us-text{
+        font-size: 22px;
+    }
+    .menu-text{
+        font-size: 16px;
+    }
+    .menu-img{
+        width: 100%;
+    }
+    .footer-list-top{
+        font-size: 12px;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .footer-list-middle{
+        font-size: 12px;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .footer-list-bottom{
+        font-size: 12px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
+
+
